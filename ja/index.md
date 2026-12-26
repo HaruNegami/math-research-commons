@@ -43,7 +43,16 @@ lang: ja
 4. 自分の主張と既存の定理について、仮定・結論・適用範囲を原文で比較する。
 5. 探索した範囲、近い結果、分からなかった点を記録する。
 
-[zbMATH Open](https://zbmath.org/)、[MathSciNet](https://mathscinet.ams.org/)、[arXiv](https://arxiv.org/) などは文献調査の手掛かりになります。アクセスできない論文は、著者の公開版や図書館等を通じて探してみましょう。
+まずは、所属機関の契約がなくても自由に文献を検索できるサービスから始めてみましょう。
+
+- [Google Scholar](https://scholar.google.com/) — 複数分野の論文・書籍を横断的に検索し、引用元や関連文献をたどる。
+- [arXiv](https://arxiv.org/) — 数学などの公開プレプリントを検索する。
+- [Hexagon](https://hexagonmath.org/) — 数学・理論計算機科学の公開研究成果を検索する。
+- [Zenodo](https://zenodo.org/)・[HAL](https://hal.science/) — 他のオープンリポジトリも必要に応じて検索する。
+
+数学の専門的な書誌情報やレビューを調べる際には、誰でも無料で利用できる [zbMATH Open](https://zbmath.org/) が役立ちます。[MathSciNet](https://mathscinet.ams.org/) も有用ですが、利用には機関契約等が必要な場合があります。
+
+検索が無料でも論文本文が無料とは限りません。Google ScholarのPDFリンクや「すべての版（All versions）」、著者のウェブサイト、公開リポジトリなどから合法的に公開されている版を探してみましょう。図書館を利用できる場合は、文献の取り寄せも選択肢です。[Google Scholarの検索ヘルプ](https://scholar.google.com/intl/ja/scholar/help.html)も参照してください。
 
 AIに広範な文献調査や新規性の比較を依頼することも役立ちます。ただし、AIが提示した論文名、著者、DOI、定理番号が実在するとは限りません。引用する前に原典を開き、実際に述べられている内容を確認してください。原文を確認できない場合は、そのことを明記します。
 

@@ -93,9 +93,19 @@ AIに関する方針や技術は変化するため、資料の日付と最新の
 
 第2章でも紹介しているサービスです。検索結果だけで新規性や正しさが保証されるわけではありません。
 
-- [zbMATH Open](https://zbmath.org/) — 数学文献の書誌・レビューを検索するためのサービス。
-- [MathSciNet](https://mathscinet.ams.org/) — AMSの数学文献データベース（アクセスには契約等が必要な場合があります）。
+### まず利用できる公開検索サービス・リポジトリ
+
+- [Google Scholar](https://scholar.google.com/) — 論文・書籍などの横断検索。引用文献や関連文献、公開されている別の版を探せます。[検索ヘルプ](https://scholar.google.com/intl/ja/scholar/help.html)
 - [arXiv](https://arxiv.org/) — 公開プレプリントを検索できます。掲載は査読済みであることを意味しません。
+- [Hexagon](https://hexagonmath.org/) — 数学・理論計算機科学の公開研究成果を検索できます。
+- [Zenodo](https://zenodo.org/)・[HAL](https://hal.science/) — 研究成果を保存・公開するリポジトリ。関連資料を検索する際にも利用できます。
+
+### 数学の専門的な書誌・レビューの検索
+
+- [zbMATH Open](https://zbmath.org/) — 誰でも無料で利用できる数学文献の書誌・レビューの検索サービス。[運営機関の案内](https://www.fiz-karlsruhe.de/en/produkte-und-dienstleistungen/zbmath-open)
+- [MathSciNet](https://mathscinet.ams.org/) — AMSの数学文献データベース（アクセスには契約等が必要な場合があります）。
+
+公開されている書誌情報と本文へのアクセスは別です。また、リポジトリでの検索・閲覧が無料でも、投稿には登録やその他の条件がある場合があります。
 
 ### 資料の追加提案
 

@@ -93,9 +93,19 @@ AI policies and technologies change; pay attention to the date of a resource and
 
 These services also appear in section 2 of the guide. Search results alone do not establish novelty or correctness.
 
-- [zbMATH Open](https://zbmath.org/) — a service for searching mathematical bibliographic records and reviews.
-- [MathSciNet](https://mathscinet.ams.org/) — the AMS mathematical literature database (access may require a subscription).
+### Public search services and repositories to start with
+
+- [Google Scholar](https://scholar.google.com/) — search across disciplines for articles, books, citations, related works, and available alternative versions. [Search Help](https://scholar.google.com/intl/us/scholar/help.html)
 - [arXiv](https://arxiv.org/) — search publicly available preprints. Posting does not imply peer review.
+- [Hexagon](https://hexagonmath.org/) — search publicly available mathematical and theoretical computer science research works.
+- [Zenodo](https://zenodo.org/) and [HAL](https://hal.science/) — repositories for preserving and sharing research outputs, also useful for finding related material.
+
+### Specialized mathematical bibliographic records and reviews
+
+- [zbMATH Open](https://zbmath.org/) — a freely available service for searching mathematical bibliographic records and reviews. [Provider information](https://www.fiz-karlsruhe.de/en/produkte-und-dienstleistungen/zbmath-open)
+- [MathSciNet](https://mathscinet.ams.org/) — the AMS mathematical literature database (access may require a subscription).
+
+Public bibliographic records do not necessarily provide full-text access. Free searching and reading in a repository does not necessarily mean that depositing a work has no registration or other requirements.
 
 ### Suggest a resource
 
