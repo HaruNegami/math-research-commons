@@ -29,7 +29,7 @@ This collection offers further reading on mathematical research, writing, resear
 Related guide sections: 1 (clarifying the problem), 2 (literature), and 7 (asking for advice).
 
 - **H. Cohn**, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/). Advice on literature searches, writing, and publication for people conducting research independently. Listed in the initial draft. The original page could not be retrieved directly, so its details remain unverified. See also the [MAA Mathematical Communication resource list](https://mathcomm.org/writing/teaching-writing/).
-- **G. Pólya**, [How to Solve It: A New Aspect of Mathematical Method](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it), Princeton University Press, 1945 (link to the 2014 edition). A classic on approaches to mathematical problem solving and discovery; published in Japanese as 『いかにして問題をとくか』.
+- **G. Pólya**, [How to Solve It: A New Aspect of Mathematical Method](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it), Princeton University Press, 1945 (link to the 2014 edition). A classic on approaches to mathematical problem solving and discovery; published in Japanese as 『いかにして問題をとくか』. It is sold by its publisher; we have not identified an open license permitting redistribution or translation.
 - **T. Tao**, [Career advice](https://terrytao.wordpress.com/career-advice/). A collection of advice on learning, research activity, and communicating one's work.
 - **W. P. Thurston**, [On proof and progress in mathematics](https://doi.org/10.1090/S0273-0979-1994-00502-6), *Bull. Amer. Math. Soc. (N.S.)* **30** (1994), 161–177; [arXiv:math/9404236](https://arxiv.org/abs/math/9404236). An essay on mathematical progress in terms of understanding and sharing ideas, as well as proving theorems.
 
@@ -45,7 +45,7 @@ Related guide sections: 4 (papers and research notes) and 8 (self-check before s
 - **S. Hitotumatu (一松 信)**, [数学論文の書き方 (How to write mathematical papers)](https://doi.org/10.11429/sugaku1947.39.276), *Sūgaku* **39** (1987), 276–281. A Japanese-language article on mathematical writing in the journal of the Mathematical Society of Japan.
 - **D. E. Knuth, T. L. Larrabee and P. M. Roberts**, [Mathematical Writing](https://www-cs-faculty.stanford.edu/~knuth/klr.html), Mathematical Association of America, 1989. Practical guidance based on a 1987 Stanford course.
 - **S. G. Krantz**, [A Primer of Mathematical Writing, Second Edition](https://arxiv.org/abs/1612.04888), arXiv:1612.04888 (2016). Covers mathematical writing techniques, TeX, and electronic publishing (the linked version was posted in 2016).
-- **T. Tao**, [On writing](https://terrytao.wordpress.com/advice-on-writing-papers/). Practical advice on structure, notation, and appropriate detail. Listed in the initial draft.
+- **T. Tao**, [On writing](https://terrytao.wordpress.com/advice-on-writing-papers/). Practical advice on structure, notation, and appropriate detail. Listed in the initial draft. In particular, [Use good notation](https://terrytao.wordpress.com/advice-on-writing-papers/use-good-notation/) discusses notation in mathematical writing.
 
 <!-- sync: ethics -->
 
@@ -60,6 +60,16 @@ Related guide sections: 2 (citation), 5 (AI use), 6 (publication), and 7 (asking
 - **Mathematical Society of Japan**, [Ethical Code (Japanese)](https://www.mathsoc.jp/compliance/EthicalCode200806.pdf), adopted 2008, revised 2012. An ethical code for members concerning support for mathematical research and learning, respect for research contributions, and fairness.
 
 These are the policies or recommendations of particular organizations and venues. This guide does not adopt every provision as its own.
+
+### Official guidance for open repositories
+
+These correspond to examples in section 6 of the guide (checked on 26 December 2026).
+
+- [Hexagon — About](https://hexagonmath.org/about): subject coverage, submission, moderation, AI use, and licensing.
+- [arXiv — Endorsement](https://info.arxiv.org/help/endorsement.html): an explanation of endorsement for submissions.
+- [Zenodo — Quick start](https://help.zenodo.org/docs/get-started/quickstart/) · [About records](https://help.zenodo.org/docs/deposit/about-records/): publishing research outputs, DOIs, and version preservation.
+- [HAL — Deposit](https://about.hal.science/en/publishing-workflow/): registration and conditions for depositing in the archive.
+- [GitHub — About CITATION files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files): how to provide citation information for software and related work.
 
 <!-- sync: verification -->
 
@@ -90,6 +100,8 @@ These services also appear in section 2 of the guide. Search results alone do no
 ### Suggest a resource
 
 When [proposing a resource in an issue](https://github.com/HaruNegami/math-research-commons/issues/new/choose), include the author, title, original URL or DOI, why it is useful, related guide sections, and any points that could not be verified. Resources reflecting different viewpoints are welcome.
+
+When suggesting a resource, where possible identify whether it has an open license (name the specific license), is free to read (reuse and translation permissions require separate confirmation), is a commercial or conventional publication, or has unverified reuse terms.
 
 External materials remain subject to their respective rights holders' terms. The guide's license does not extend to them. The descriptions here are independently written introductions and summaries.
 

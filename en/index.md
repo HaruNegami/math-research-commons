@@ -23,7 +23,7 @@ These are evolving recommendations, not universal or binding rules. Practices va
 ## 1. Clarify what you want to show
 
 - Explain the problem, its context, objects, hypotheses, and conclusion in your own words.
-- Check definitions, notation, and the conventional meanings of terms.
+- Clarify the objects and concepts you are exploring in your own terms.
 - Distinguish examples, computational observations, conjectures, and proved theorems.
 - Explore small, boundary, and special cases, including what happens when hypotheses are dropped.
 
@@ -51,7 +51,41 @@ An example prompt for an AI-assisted literature search:
 
 > Search broadly for prior work on this problem, including alternate terminology and related fields. Compare the hypotheses and conclusions of existing theorems with my claim. Give links to original sources, relevant passages, and points you could not verify. Do not invent references or assert novelty based on speculation; label unchecked information.
 
-Provide available bibliographic information, including authors, title, publication details, and persistent identifiers. When relying on a prior result or idea, identify the relevant source and result so that readers can trace it.
+### Important: how to cite references
+
+> **Citations recognize prior contributions and allow readers to trace and verify the basis of a claim. A bibliography at the end of a paper is not sufficient on its own.**
+
+#### Cite sources in the text
+
+- Cite the relevant source where you use a known theorem, lemma, proof method, idea, data, or code. Rephrasing a source in your own words does not remove the need for attribution.
+- For a specific result, give the theorem number, section, or page where possible, and check that its hypotheses actually apply.
+- Distinguish known results from your contribution. Depending on how an idea or result was learned, also consider appropriate acknowledgment or authorship for contributions from talks, correspondence, or collaborators (consult the other person before disclosing unpublished material).
+- If the primary source is inaccessible, cite the secondary source you actually consulted and identify the original as unchecked. Do not copy references or theorem numbers guessed by AI.
+
+For example, in a numbered citation style, use `[1]` for a work as a whole, `[1, Theorem 2.3]` for a particular theorem, or `[1, p. 15]` for a specific passage (the latter two locators are illustrative). Other styles, such as author–year, may be recommended by your venue.
+
+#### What to include in a bibliography
+
+| Resource type | Information to include, where available |
+| --- | --- |
+| Journal article | Authors, article title, journal, volume and issue, year, page range or article number, DOI |
+| Book | Authors, title, edition, publisher, year, relevant pages where needed |
+| Preprint | Authors, title, year posted, arXiv ID, Hexagon ID, DOI or similar identifier, relevant version |
+| Web resource | Author or organization, page title, URL, publication or update date (access date if unknown) |
+| Data or software | Creators, title, version or release, year, DOI or persistent URL |
+
+Real examples of reference entries:
+
+1. G. Pólya, *How to Solve It: A New Aspect of Mathematical Method*, Princeton University Press, 1945.
+2. W. P. Thurston, On proof and progress in mathematics, *Bull. Amer. Math. Soc. (N.S.)* **30** (1994), 161–177. [DOI: 10.1090/S0273-0979-1994-00502-6](https://doi.org/10.1090/S0273-0979-1994-00502-6).
+
+In a numbered style, match the in-text numbers to the bibliography. Alphabetical ordering by authors' surnames is common in mathematics. In LaTeX, BibTeX or BibLaTeX can help keep citation numbers consistent. Record the version you actually read, and identify it when a preprint differs from the published article.
+
+#### Attribution and permission are separate
+
+Discussing a source in your own words is different from reproducing its text or figures or publishing a translation. **Free-to-read materials do not necessarily carry permission for unrestricted reuse or translation.** When quoting verbatim, distinguish the quotation and identify its source and location. For reproduction and translation, check the license and applicable quotation requirements separately.
+
+Further guidance: [EMS Code of Practice for Mathematical Publication](https://euromathsoc.org/code-of-practice) (recommendations for authors on novelty and attribution).
 
 Not finding the same result within a search is different from establishing that no one has proved it. Describe novelty with appropriate qualifications.
 
@@ -91,6 +125,8 @@ There is no single mandatory structure for mathematical papers, but the followin
 | Limitations and future work | Open questions, inapplicable cases, and unverified steps |
 | Acknowledgments, AI use, references | Credit, sources, and tools used |
 
+Check the terminology and notation used in the literature. When introducing your own definitions or notation, explain their meaning to help readers follow your work.
+
 Writing helps others understand, check, and build on the result. Use your own voice and distinguish known results from new contributions. If you cannot explain a critical step, identify it as under verification rather than presenting it as a finished proof.
 
 Further reading: [writing mathematics](references/#writing).
@@ -125,7 +161,23 @@ Choose a form appropriate for the stage of the research.
 - **Preprints:** Present the work in a form readers can examine. Public posting is not the same as peer review.
 - **Journals and conferences:** Check scope, submission rules, review procedures, fees, AI policies, and simultaneous-submission rules.
 
-Consult the current rules of the platform, such as the [arXiv submission guidelines](https://info.arxiv.org/help/submit/index.html). Registration or endorsement may be needed depending on the venue. Do not misrepresent affiliations or qualifications.
+### Examples of open repositories and sharing venues
+
+Choose a venue suited to the stage and purpose of the work. These are examples based on official guidance checked on 26 December 2026; no particular service is mandatory.
+
+| Venue | Features and points to check |
+| --- | --- |
+| [Hexagon (hexagonmath.org)](https://hexagonmath.org/) | A new repository for research-level work and exposition in mathematics and theoretical computer science, including AI-assisted research. ORCID, pdfLaTeX sources, appropriate attribution, and moderation before posting are among its requirements. [Submission guidance](https://hexagonmath.org/about) |
+| [arXiv](https://arxiv.org/) | A multidisciplinary preprint repository, including mathematics. Endorsement may be required when submitting for the first time or in a new category; submissions are also moderated. [Submission guidance](https://info.arxiv.org/help/submit/index.html) · [Endorsement](https://info.arxiv.org/help/endorsement.html) |
+| [Zenodo](https://zenodo.org/) | A general-purpose repository for research outputs, notes, data, software, and presentation materials. It assigns DOIs to published records and does not provide mathematical peer review. [Publishing guidance](https://help.zenodo.org/docs/get-started/quickstart/) |
+| [HAL](https://hal.science/) | A French-based open archive for outputs from research institutions in France and abroad, including preprints. An account is required; check eligibility, including any affiliation requirements. [Deposit guidance](https://about.hal.science/en/publishing-workflow/) |
+| [GitHub](https://github.com/) (complementary sharing venue) | Useful for collaboration, research notes, computational code, and formalizations. It is not a specialized scholarly preprint repository. Record releases or commits for version-specific citation, and archive material with a service such as Zenodo if appropriate. [Citation files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files) |
+
+Hexagon also considers works that contributors choose not to submit, or cannot submit, to arXiv. Contributors should nevertheless have good reason to regard their results as sound and make an honest effort to attribute prior work. If parts remain unresolved, mark them clearly and check whether the chosen venue accepts that kind of material.
+
+> **Posting to a repository does not mean that a work has passed peer review or that its mathematical correctness or novelty has been established.**
+
+Check each venue's current official guidance on registration, endorsement, screening, AI use, and licensing. Do not misrepresent affiliations or qualifications. If sharing the same work in multiple places, identify versions as belonging to the same work and check the policy of any journal to which you plan to submit.
 
 If errors are found after posting, correct or withdraw the work as appropriate and identify the version and changes. Discuss authorship, contributions, acknowledgment, and publication timing with collaborators. Do not publish another person's unpublished results without permission.
 
@@ -154,7 +206,8 @@ Further reading: [mathematical research practices](references/#research) and [re
 Not every box must be checked before exploration can continue. Clearly distinguish unchecked material and choose a suitable form of sharing.
 
 - [ ] I can explain the problem, hypotheses, conclusion, and status of the work.
-- [ ] I searched related literature and checked cited references against original sources.
+- [ ] I searched related literature and checked references, their contents, and relevant locations; I identified any unchecked primary sources.
+- [ ] I cite existing results, methods, and ideas where I use them, with corresponding bibliography entries.
 - [ ] I distinguish known results from my contribution and avoid unsupported novelty claims.
 - [ ] I checked the steps of proofs and identify any parts not understood or verified.
 - [ ] I describe the conditions and limits of examples, programs, and formalizations.

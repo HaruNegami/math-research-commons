@@ -29,7 +29,7 @@ lang: ja
 対応するガイド：第1章（問題の明確化）、第2章（先行研究）、第7章（相談）。
 
 - **H. Cohn**, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/). 独立して研究を進める方に向けた、文献調査・論文執筆・出版についての助言。初版掲載資料。原典ページの本文は直接取得できなかったため、詳細は未確認です。[MAA Mathematical Communication の紹介](https://mathcomm.org/writing/teaching-writing/)も参照。
-- **G. Pólya**, [How to Solve It: A New Aspect of Mathematical Method](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it), Princeton University Press, 1945（リンク先は2014年版）。邦題『いかにして問題をとくか』。問題解決や発見の方法を考えるための古典。
+- **G. Pólya**, [How to Solve It: A New Aspect of Mathematical Method](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it), Princeton University Press, 1945（リンク先は2014年版）。邦題『いかにして問題をとくか』。問題解決や発見の方法を考えるための古典。出版社が販売する書籍であり、自由な転載・翻訳を許諾するオープンライセンスは確認できていません。
 - **T. Tao**, [Career advice](https://terrytao.wordpress.com/career-advice/). 研究者としての学習、研究活動、成果発表などに関する助言集。
 - **W. P. Thurston**, [On proof and progress in mathematics](https://doi.org/10.1090/S0273-0979-1994-00502-6), *Bull. Amer. Math. Soc. (N.S.)* **30** (1994), 161–177; [arXiv:math/9404236](https://arxiv.org/abs/math/9404236). 数学の発展を、証明の完成だけでなく、数学的理解とその共有という観点から考える論考。
 
@@ -45,7 +45,7 @@ lang: ja
 - **一松 信 (S. Hitotumatu)**, [数学論文の書き方](https://doi.org/10.11429/sugaku1947.39.276), 『数学』 **39** (1987), 276–281. 日本語で読める日本数学会誌の執筆指南。
 - **D. E. Knuth, T. L. Larrabee and P. M. Roberts**, [Mathematical Writing](https://www-cs-faculty.stanford.edu/~knuth/klr.html), Mathematical Association of America, 1989. 1987年のスタンフォード大学の講義に基づく実践的な数学文章の指南書。
 - **S. G. Krantz**, [A Primer of Mathematical Writing, Second Edition](https://arxiv.org/abs/1612.04888), arXiv:1612.04888 (2016). 数学文章の技法からTeX、電子出版まで扱う資料（リンク先は2016年公開版）。
-- **T. Tao**, [On writing](https://terrytao.wordpress.com/advice-on-writing-papers/). 論文の構成、記号、説明の詳しさなどについての実践的な助言。初版掲載資料。
+- **T. Tao**, [On writing](https://terrytao.wordpress.com/advice-on-writing-papers/). 論文の構成、記号、説明の詳しさなどについての実践的な助言。初版掲載資料。特に [Use good notation](https://terrytao.wordpress.com/advice-on-writing-papers/use-good-notation/) は論文を書く際の記号の選び方についての助言です。
 
 <!-- sync: ethics -->
 
@@ -60,6 +60,16 @@ lang: ja
 - **日本数学会**, [一般社団法人日本数学会倫理綱領](https://www.mathsoc.jp/compliance/EthicalCode200806.pdf), 2008年制定、2012年改正。数学研究・学習への支援、研究成果の尊重、公平性などに関する会員向けの倫理綱領。
 
 これらは各組織・投稿先の指針です。本ガイドがすべての規定をそのまま採用するわけではありません。
+
+### 公開リポジトリの公式案内
+
+第6章の公開先の例に対応します（2026年12月26日確認）。
+
+- [Hexagon — About](https://hexagonmath.org/about)：対象分野、投稿方法、モデレーション、AI利用、ライセンスに関する案内。
+- [arXiv — Endorsement](https://info.arxiv.org/help/endorsement.html)：投稿に必要な推薦制度の説明。
+- [Zenodo — Quick start](https://help.zenodo.org/docs/get-started/quickstart/)・[About records](https://help.zenodo.org/docs/deposit/about-records/)：研究成果の公開方法とDOI、版の保存に関する説明。
+- [HAL — Deposit](https://about.hal.science/en/publishing-workflow/)：アーカイブへの登録・投稿条件の説明。
+- [GitHub — About CITATION files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files)：ソフトウェア等の引用情報を提供する方法。
 
 <!-- sync: verification -->
 
@@ -90,6 +100,8 @@ AIに関する方針や技術は変化するため、資料の日付と最新の
 ### 資料の追加提案
 
 [Issueで提案する](https://github.com/HaruNegami/math-research-commons/issues/new/choose)際には、著者、題名、原典のURLやDOI、推奨理由、関連するガイドの章、確認できなかった点を添えてください。異なる立場の資料も歓迎します。
+
+資料を提案する際には、可能であれば「オープンライセンス（具体的なライセンス名も記載）」「無料閲覧可（転載・翻訳の許諾は別途確認）」「一般の出版物」「利用条件未確認」を区別してください。
 
 外部資料の著作権・利用条件はそれぞれの権利者に帰属します。本ガイドのライセンスは外部資料に及びません。文章は紹介・要約のために独自に記述しています。
 
