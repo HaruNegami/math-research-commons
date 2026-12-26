@@ -18,6 +18,7 @@
 - まず該当するIssueがあればリンクしてください。軽微な誤字修正などは直接PRで構いません。
 - 変更理由と根拠、引用元を説明し、一つのPRを一つの主題に絞ってください。
 - 翻訳は原文の該当箇所と対応する版を示し、原文の趣旨を保ちます。差異や独自の追加は明記し、別言語版に反映できるようにします。
+- 日英の内容変更は同じPRで反映し、レビュー後に章単位の同期記録を更新します。言語固有の修正は理由を記録できます。[翻訳管理の手引き](TRANSLATIONS.md)を参照してください。
 - 新しい言語の追加を歓迎します。翻訳者に負担が集中しないよう、有志で段階的に更新します。
 - 外部記事の全文・翻訳・画像などは、権利者の許諾または適用される利用条件を確認したうえで掲載してください。通常の参照リンクと適切な引用は歓迎します。
 - 変更はレビューを経て反映します。意見の相違は可能な範囲で記録し、合意のない提案を一律の規則にしません。
@@ -46,6 +47,7 @@ Distinguish criticism of content from attacks on individuals. Insults, discrimin
 - Link the relevant issue if one exists. Minor spelling corrections may be submitted directly.
 - Explain the change, reasons, sources, and scope; keep each PR focused.
 - In translations, identify the source passage and version, preserve its meaning, and mark local differences or original additions.
+- Update both Japanese and English in the same PR for substantive changes, and record reviewed sections. Language-only corrections may be documented with a reason. See [translation management](TRANSLATIONS.md).
 - Additional languages are welcome. Translations can be updated gradually by volunteers.
 - Check permissions or applicable terms before reproducing full external articles, translations, or images. Ordinary reference links and appropriate quotation are welcome.
 - Changes are reviewed before inclusion. Differences of opinion should be recorded where practical, rather than turned into universal rules without agreement.

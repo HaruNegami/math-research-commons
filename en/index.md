@@ -4,6 +4,8 @@ title: An open guide to mathematical research
 lang: en
 ---
 
+<!-- sync: intro -->
+
 [Home / トップ](../) · [日本語](../ja/)
 
 # An open guide to mathematical research
@@ -16,6 +18,8 @@ This guide is for anyone who wants to learn how research is conducted, including
 
 These are evolving recommendations, not universal or binding rules. Practices vary across mathematical fields and publication venues, and AI tools are changing. The guide welcomes alternative perspectives and will be revised through discussion.
 
+<!-- sync: clarify -->
+
 ## 1. Clarify what you want to show
 
 - Explain the problem, its context, objects, hypotheses, and conclusion in your own words.
@@ -24,6 +28,8 @@ These are evolving recommendations, not universal or binding rules. Practices va
 - Explore small, boundary, and special cases, including what happens when hypotheses are dropped.
 
 Choosing a difficult problem is not inherently wrong. Stronger claims require correspondingly careful verification. A research note that honestly identifies unresolved questions can still be valuable.
+
+<!-- sync: literature -->
 
 ## 2. Search and cite the literature
 
@@ -47,6 +53,8 @@ Provide available bibliographic information, including authors, title, publicati
 
 Not finding the same result within a search is different from establishing that no one has proved it. Describe novelty with appropriate qualifications.
 
+<!-- sync: verification -->
+
 ## 3. Verify the proof
 
 A proof establishes a conclusion logically from its hypotheses; plausibility alone is not enough.
@@ -60,6 +68,8 @@ A proof establishes a conclusion logically from its hypotheses; plausibility alo
 AI can help find possible errors, but agreement between multiple AI systems does not replace an independent proof or peer review. If using a proof assistant such as Lean, inspect the formalized statement, assumptions, unfinished parts, and axioms, and check that it captures the intended mathematical claim.
 
 Identify any part you do not yet understand. Stating precisely what remains unclear makes it easier for others to offer useful advice.
+
+<!-- sync: writing -->
 
 ## 4. Write a paper or research note
 
@@ -77,6 +87,8 @@ There is no single mandatory structure for mathematical papers, but the followin
 
 Writing helps others understand, check, and build on the result. Use your own voice and distinguish known results from new contributions. If you cannot explain a critical step, identify it as under verification rather than presenting it as a finished proof.
 
+<!-- sync: ai-transparency -->
+
 ## 5. Be transparent about AI use
 
 Whether AI was used does not by itself determine the value or correctness of research. Knowing where it was used and what was verified, however, helps readers understand the status of a result.
@@ -93,6 +105,8 @@ Illustrative disclosure (adapt to the actual work):
 
 Policies on AI use vary across venues and collaborations. Check current requirements and discuss uncertainties in advance.
 
+<!-- sync: publication -->
+
 ## 6. Share and publish results
 
 Choose a form appropriate for the stage of the research.
@@ -105,6 +119,8 @@ Consult the current rules of the platform, such as the [arXiv submission guideli
 
 If errors are found after posting, correct or withdraw the work as appropriate and identify the version and changes. Discuss authorship, contributions, acknowledgment, and publication timing with collaborators. Do not publish another person's unpublished results without permission.
 
+<!-- sync: consultation -->
+
 ## 7. Ask researchers and other participants for advice
 
 Mathematical discussion should be open while respecting other people's time and capacity.
@@ -116,6 +132,8 @@ Mathematical discussion should be open while respecting other people's time and 
 - Distinguish criticism of an argument from judgment of a person. Welcome corrections and different perspectives.
 
 Advice from specialists is valuable, not a ritual for obtaining permission to do mathematics. Evaluate arguments and evidence rather than participants' affiliations or academic degrees.
+
+<!-- sync: self-check -->
 
 ## 8. Self-check before sharing
 
@@ -130,6 +148,8 @@ Not every box must be checked before exploration can continue. Clearly distingui
 - [ ] I checked credit, contributions, authorship, and permission to share the work.
 - [ ] I checked applicable venue rules and the version to be made public.
 
+<!-- sync: resources -->
+
 ## 9. Further reading and discussion
 
 - Henry Cohn, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/) — a recommended resource for people pursuing mathematical research independently (the full page could not be retrieved during this edit).
@@ -137,6 +157,8 @@ Not every box must be checked before exploration can continue. Clearly distingui
 - [arXiv: Submission Guidelines](https://info.arxiv.org/help/submit/index.html) — official guidance for submitting a preprint.
 
 Rights and terms for these external works remain with their respective rights holders. Suggested summaries and translations are welcome; verify applicable permissions before reproducing complete works or translations.
+
+<!-- sync: community -->
 
 ## 10. Help this guide grow
 

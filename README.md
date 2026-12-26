@@ -17,6 +17,7 @@ This project brings together practical knowledge on literature searches, proof v
 - [意見・修正・資料の提案 / Submit feedback](https://github.com/HaruNegami/math-research-commons/issues/new/choose)
 - [これまでの議論 / Browse issues](https://github.com/HaruNegami/math-research-commons/issues)
 - [投稿・翻訳・編集の手引き / Contributing](CONTRIBUTING.md)
+- [翻訳管理 / Translation management](TRANSLATIONS.md)
 - [行動規範 / Code of conduct](CODE_OF_CONDUCT.md)
 
 このガイドは試験的な初版です。異なる意見や批判を歓迎し、議論を通じて随時更新します。特定の学会・研究機関の公式指針でも、数学の正しさを認定する制度でもありません。

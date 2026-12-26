@@ -22,7 +22,7 @@ Track topics, reasons, evidence, and proposed changes, including critical perspe
 2. 論点、根拠、未確認事項、賛否の理由を分けて要約する。/ Summarize the topic, evidence, uncertainties, and reasons for differing views.
 3. 検討状態を「確認中」「議論中」「反映予定」「反映済み」「保留」等で記録する。/ Record a status such as checking, discussing, planned, incorporated, or deferred.
 4. 採用する変更はPRへリンクし、反映しない場合も可能な範囲で理由を説明する。/ Link adopted changes to PRs and explain non-adoption where practical.
-5. 他言語反映が必要な場合は、翻訳の対応箇所を記録する。/ Track translation updates.
+5. 他言語反映が必要な場合は、翻訳の対応箇所を記録する。[翻訳管理](TRANSLATIONS.md)に沿って章ごとにレビューし、同期記録を更新する。/ Track translation updates and review and record each affected section following [translation management](TRANSLATIONS.md).
 6. 個人情報等を含む投稿には公開のまま詳細を転載せず、行動規範に沿って対応する。/ For sensitive posts, do not reproduce private details; follow the Code of Conduct.
 
 運営は有志によるため、全件への返信や対応期限は保証しない。ガイドの変更は根拠と議論を尊重し、決定的な合意がない場合はその旨を記す。
