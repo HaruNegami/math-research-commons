@@ -1,0 +1,96 @@
+---
+layout: default
+title: References and resources
+lang: en
+---
+
+<!-- sync: intro -->
+
+[English guide](../) · [日本語](../../ja/references/) · [Home](../../)
+
+# References and resources
+
+This collection offers further reading on mathematical research, writing, research ethics, AI use, and proof verification. It does not establish any single viewpoint as the only acceptable standard.
+
+**About the origins of the guide:** The initial draft of 26 December 2026 drew on the questions that motivated the project, discussions with researchers, and general research practices. The resources listed in that draft were Henry Cohn's advice, Terence Tao's “On writing,” and arXiv's submission guidance. The list below also includes materials investigated after drafting the initial guide. Not every item was a direct source for that draft. Bibliographic information or publicly available materials have been checked for inclusion, but not every work has been read in full.
+
+- [Mathematical research practices](#research)
+- [Writing mathematics](#writing)
+- [Research ethics and publication](#ethics)
+- [Proof verification and AI use](#verification)
+- [Literature search tools](#search-tools)
+
+<!-- sync: research -->
+
+<a id="research"></a>
+
+## 1. Mathematical research practices
+
+Related guide sections: 1 (clarifying the problem), 2 (literature), and 7 (asking for advice).
+
+- **H. Cohn**, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/). Advice on literature searches, writing, and publication for people conducting research independently. Listed in the initial draft. The original page could not be retrieved directly, so its details remain unverified. See also the [MAA Mathematical Communication resource list](https://mathcomm.org/writing/teaching-writing/).
+- **G. Pólya**, [How to Solve It: A New Aspect of Mathematical Method](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it), Princeton University Press, 1945 (link to the 2014 edition). A classic on approaches to mathematical problem solving and discovery; published in Japanese as 『いかにして問題をとくか』.
+- **T. Tao**, [Career advice](https://terrytao.wordpress.com/career-advice/). A collection of advice on learning, research activity, and communicating one's work.
+- **W. P. Thurston**, [On proof and progress in mathematics](https://doi.org/10.1090/S0273-0979-1994-00502-6), *Bull. Amer. Math. Soc. (N.S.)* **30** (1994), 161–177; [arXiv:math/9404236](https://arxiv.org/abs/math/9404236). An essay on mathematical progress in terms of understanding and sharing ideas, as well as proving theorems.
+
+<!-- sync: writing -->
+
+<a id="writing"></a>
+
+## 2. Writing mathematics
+
+Related guide sections: 4 (papers and research notes) and 8 (self-check before sharing).
+
+- **P. R. Halmos**, [How to write mathematics](https://doi.org/10.5169/seals-43857), *L’Enseignement Mathématique* **16** (1970), 123–152. Advice on writing with the communication of mathematical ideas to readers at its center.
+- **S. Hitotumatu (一松 信)**, [数学論文の書き方 (How to write mathematical papers)](https://doi.org/10.11429/sugaku1947.39.276), *Sūgaku* **39** (1987), 276–281. A Japanese-language article on mathematical writing in the journal of the Mathematical Society of Japan.
+- **D. E. Knuth, T. L. Larrabee and P. M. Roberts**, [Mathematical Writing](https://www-cs-faculty.stanford.edu/~knuth/klr.html), Mathematical Association of America, 1989. Practical guidance based on a 1987 Stanford course.
+- **S. G. Krantz**, [A Primer of Mathematical Writing, Second Edition](https://arxiv.org/abs/1612.04888), arXiv:1612.04888 (2016). Covers mathematical writing techniques, TeX, and electronic publishing (the linked version was posted in 2016).
+- **T. Tao**, [On writing](https://terrytao.wordpress.com/advice-on-writing-papers/). Practical advice on structure, notation, and appropriate detail. Listed in the initial draft.
+
+<!-- sync: ethics -->
+
+<a id="ethics"></a>
+
+## 3. Research ethics and publication
+
+Related guide sections: 2 (citation), 5 (AI use), 6 (publication), and 7 (asking for advice).
+
+- **arXiv**, [Submission Overview](https://info.arxiv.org/help/submit/index.html) (listed in the initial draft) and [Code of Conduct](https://info.arxiv.org/help/policies/code_of_conduct.html). Official guidance on preprint submission and participants' responsibilities. Check the current version before submitting.
+- **European Mathematical Society (EMS)**, [Code of Practice for Mathematical Publication](https://euromathsoc.org/code-of-practice), approved 19 March 2025. Guidance on responsibilities of authors, reviewers, editors, and publishers, including novelty checks, attribution, disclosure of AI use, and coauthor consent.
+- **Mathematical Society of Japan**, [Ethical Code (Japanese)](https://www.mathsoc.jp/compliance/EthicalCode200806.pdf), adopted 2008, revised 2012. An ethical code for members concerning support for mathematical research and learning, respect for research contributions, and fairness.
+
+These are the policies or recommendations of particular organizations and venues. This guide does not adopt every provision as its own.
+
+<!-- sync: verification -->
+
+<a id="verification"></a>
+
+## 4. Proof verification and AI use
+
+Related guide sections: 3 (proof verification), 5 (AI use), and 8 (self-check before sharing).
+
+- **Lean**, [Validating a Lean Proof](https://lean-lang.org/doc/reference/latest/ValidatingProofs/). Official guidance on checking the correspondence between a formal statement and its intended claim, the axioms used, and unfinished proofs.
+- **T. Tao**, [On “local” and “global” errors in mathematical papers, and how to detect them](https://terrytao.wordpress.com/advice-on-writing-papers/on-local-and-global-errors-in-mathematical-papers-and-how-to-detect-them/). An explanation of the distinction between errors in individual steps and errors in the argument's overall structure, and ways to investigate them.
+- **T. Tao**, [AI contributions to Erdős problems](https://terrytao.wordpress.com/wp-content/uploads/2026/01/ai-contributions-to-erdos-problems.pdf), January 2026 (talk slides). Examples of AI use in mathematics and tentative recommendations concerning disclosure and proof verification.
+
+AI policies and technologies change; pay attention to the date of a resource and subsequent updates.
+
+<!-- sync: search-tools -->
+
+<a id="search-tools"></a>
+
+## 5. Literature search tools
+
+These services also appear in section 2 of the guide. Search results alone do not establish novelty or correctness.
+
+- [zbMATH Open](https://zbmath.org/) — a service for searching mathematical bibliographic records and reviews.
+- [MathSciNet](https://mathscinet.ams.org/) — the AMS mathematical literature database (access may require a subscription).
+- [arXiv](https://arxiv.org/) — search publicly available preprints. Posting does not imply peer review.
+
+### Suggest a resource
+
+When [proposing a resource in an issue](https://github.com/HaruNegami/math-research-commons/issues/new/choose), include the author, title, original URL or DOI, why it is useful, related guide sections, and any points that could not be verified. Resources reflecting different viewpoints are welcome.
+
+External materials remain subject to their respective rights holders' terms. The guide's license does not extend to them. The descriptions here are independently written introductions and summaries.
+
+[Return to the English guide](../) · [日本語](../../ja/references/)

@@ -8,13 +8,13 @@
 
 | 言語 | 管理対象 |
 | --- | --- |
-| 日本語 | `ja/index.md`（自動チェック対象） |
-| English | `en/index.md`（自動チェック対象） |
+| 日本語 | `ja/index.md`、`ja/references/index.md`（自動チェック対象） |
+| English | `en/index.md`、`en/references/index.md`（自動チェック対象） |
 | その他 | 有志による翻訳を歓迎。追加時に対象・担当・参照版を記録する。 |
 
 ### 編集の流れ
 
-1. 対応する章の `<!-- sync: ... -->` ID を両言語でそろえたまま編集します。新しい章は両方に同じIDを追加します。
+1. 対応する章の `<!-- sync: ... -->` ID を両言語でそろえたまま編集します。新しい章は両方に同じIDを追加します。参考文献ページは同期記録上 `references-` を先頭に付けます（例：`record references-writing`）。
 2. 内容の変更は原則として同じPRで両言語に反映します。翻訳がまだできない場合は、Issueで章ID・変更内容・参照版を記録し、翻訳協力を募ってから統合します。
 3. 両言語の意味を読み比べた後、対象の章を記録します。例えば文献調査の章なら次のコマンドです（Python 3のみ必要）。
 
@@ -42,13 +42,13 @@ Either language may be the starting point for an improvement; neither automatica
 
 | Language | Tracking |
 | --- | --- |
-| Japanese | `ja/index.md` (automated checks) |
-| English | `en/index.md` (automated checks) |
+| Japanese | `ja/index.md`, `ja/references/index.md` (automated checks) |
+| English | `en/index.md`, `en/references/index.md` (automated checks) |
 | Other languages | Volunteer translations welcome; document scope, contributors and reference version when added. |
 
 ### Workflow
 
-1. Keep matching `<!-- sync: ... -->` section IDs in both guides. Add the same ID in both for a new section.
+1. Keep matching `<!-- sync: ... -->` section IDs in both guides. Add the same ID in both for a new section. Sections of the references page use the `references-` prefix in the sync record (for example, `record references-writing`).
 2. Make substantive changes to both versions in the same PR where possible. If translation is not yet available, open an issue with the section ID, proposed change and reference version, and seek translation assistance before merging.
 3. Compare the meaning of the two versions, then record the reviewed section. For the literature section, for example (only Python 3 is needed):
 

@@ -16,6 +16,7 @@ Access to research training is not equally distributed. As new tools, including 
 
 - [日本語版](ja/)
 - [English version](en/)
+- [参考文献・リソース集](ja/references/) / [References and resources](en/references/)
 
 ## 参加する / Contribute
 

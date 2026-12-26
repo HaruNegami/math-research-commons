@@ -12,6 +12,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = Path(".github/translation-sync.json")
 LANGS = {"ja": "ja/index.md", "en": "en/index.md"}
+PAGES = {"": LANGS, "references-": {"ja": "ja/references/index.md", "en": "en/references/index.md"}}
 MARKER = re.compile(r"^<!-- sync: ([a-z][a-z0-9-]*) -->[ \t]*$", re.M)
 
 
@@ -38,11 +39,18 @@ def fingerprints(text, path):
 
 
 def current():
-    data = {lang: fingerprints((ROOT / path).read_text(encoding="utf-8"), path)
-            for lang, path in LANGS.items()}
-    if list(data["ja"]) != list(data["en"]):
-        fail(f"Section IDs/order differ: JA={list(data['ja'])}; EN={list(data['en'])}")
-    return {key: {lang: data[lang][key] for lang in LANGS} for key in data["ja"]}
+    result = {}
+    for prefix, paths in PAGES.items():
+        data = {lang: fingerprints((ROOT / path).read_text(encoding="utf-8"), path)
+                for lang, path in paths.items()}
+        if list(data["ja"]) != list(data["en"]):
+            fail(f"{prefix or 'guide'}: section IDs/order differ: JA={list(data['ja'])}; EN={list(data['en'])}")
+        for key in data["ja"]:
+            name = prefix + key
+            if name in result:
+                fail(f"Duplicate manifest ID {name}")
+            result[name] = {lang: data[lang][key] for lang in LANGS}
+    return result
 
 
 def read_manifest():

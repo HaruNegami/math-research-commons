@@ -29,6 +29,8 @@ These are evolving recommendations, not universal or binding rules. Practices va
 
 Choosing a difficult problem is not inherently wrong. Stronger claims require correspondingly careful verification. A research note that honestly identifies unresolved questions can still be valuable.
 
+Further reading: [mathematical research practices](references/#research).
+
 <!-- sync: literature -->
 
 ## 2. Search and cite the literature
@@ -53,6 +55,8 @@ Provide available bibliographic information, including authors, title, publicati
 
 Not finding the same result within a search is different from establishing that no one has proved it. Describe novelty with appropriate qualifications.
 
+Further reading: [research practices](references/#research), [research ethics](references/#ethics), and [literature search tools](references/#search-tools).
+
 <!-- sync: verification -->
 
 ## 3. Verify the proof
@@ -68,6 +72,8 @@ A proof establishes a conclusion logically from its hypotheses; plausibility alo
 AI can help find possible errors, but agreement between multiple AI systems does not replace an independent proof or peer review. If using a proof assistant such as Lean, inspect the formalized statement, assumptions, unfinished parts, and axioms, and check that it captures the intended mathematical claim.
 
 Identify any part you do not yet understand. Stating precisely what remains unclear makes it easier for others to offer useful advice.
+
+Further reading: [proof verification and AI use](references/#verification).
 
 <!-- sync: writing -->
 
@@ -87,6 +93,8 @@ There is no single mandatory structure for mathematical papers, but the followin
 
 Writing helps others understand, check, and build on the result. Use your own voice and distinguish known results from new contributions. If you cannot explain a critical step, identify it as under verification rather than presenting it as a finished proof.
 
+Further reading: [writing mathematics](references/#writing).
+
 <!-- sync: ai-transparency -->
 
 ## 5. Be transparent about AI use
@@ -105,6 +113,8 @@ Illustrative disclosure (adapt to the actual work):
 
 Policies on AI use vary across venues and collaborations. Check current requirements and discuss uncertainties in advance.
 
+Further reading: [proof verification and AI use](references/#verification) and [research ethics](references/#ethics).
+
 <!-- sync: publication -->
 
 ## 6. Share and publish results
@@ -119,6 +129,8 @@ Consult the current rules of the platform, such as the [arXiv submission guideli
 
 If errors are found after posting, correct or withdraw the work as appropriate and identify the version and changes. Discuss authorship, contributions, acknowledgment, and publication timing with collaborators. Do not publish another person's unpublished results without permission.
 
+Further reading: [research ethics and publication](references/#ethics).
+
 <!-- sync: consultation -->
 
 ## 7. Ask researchers and other participants for advice
@@ -132,6 +144,8 @@ Mathematical discussion should be open while respecting other people's time and 
 - Distinguish criticism of an argument from judgment of a person. Welcome corrections and different perspectives.
 
 Advice from specialists is valuable, not a ritual for obtaining permission to do mathematics. Evaluate arguments and evidence rather than participants' affiliations or academic degrees.
+
+Further reading: [mathematical research practices](references/#research) and [research ethics](references/#ethics).
 
 <!-- sync: self-check -->
 
@@ -148,11 +162,17 @@ Not every box must be checked before exploration can continue. Clearly distingui
 - [ ] I checked credit, contributions, authorship, and permission to share the work.
 - [ ] I checked applicable venue rules and the version to be made public.
 
+Further reading: [writing mathematics](references/#writing) and [proof verification and AI use](references/#verification).
+
 <!-- sync: resources -->
 
 ## 9. Further reading and discussion
 
-- Henry Cohn, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/) — a recommended resource for people pursuing mathematical research independently (the full page could not be retrieved during this edit).
+The **[references and resources collection](references/)** gathers materials on mathematical research, writing, research ethics, AI use, and proof verification. It distinguishes resources listed in the initial draft from those investigated later.
+
+Resources listed in the initial draft:
+
+- Henry Cohn, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/) — a recommended resource for people pursuing mathematical research independently (the full page could not be retrieved during initial drafting).
 - Terence Tao, [On writing](https://terrytao.wordpress.com/advice-on-writing-papers/) — practical advice on organizing and communicating mathematical work.
 - [arXiv: Submission Guidelines](https://info.arxiv.org/help/submit/index.html) — official guidance for submitting a preprint.
 

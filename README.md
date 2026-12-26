@@ -11,6 +11,7 @@ This project brings together practical knowledge on literature searches, proof v
 
 - [日本語](ja/index.md)
 - [English](en/index.md)
+- [参考文献・リソース集（日本語）](ja/references/index.md) / [References and resources (English)](en/references/index.md)
 
 ## Contribute / 参加する
 
