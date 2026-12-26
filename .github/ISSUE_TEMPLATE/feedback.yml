@@ -1,0 +1,59 @@
+name: "意見・修正・翻訳 / Feedback and suggestions"
+description: "ガイドへの意見、誤りの指摘、参考資料、翻訳など / Suggestions, corrections, resources, translations"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        批判・異論も歓迎します。所属や学位は問いません。1件につき1つの話題を目安にしてください。
+        Criticism and disagreement are welcome. No affiliation or degree is required. Please focus on one topic.
+        [投稿ルール / Contribution guidelines](https://github.com/HaruNegami/math-research-commons/blob/main/CONTRIBUTING.md)
+
+        このフォームは公開されます。個人情報・未公開資料を含めないでください。
+        This issue will be public. Do not include private information or unpublished materials.
+  - type: dropdown
+    id: category
+    attributes:
+      label: "分類 / Category"
+      options:
+        - "誤記・誤り / Correction"
+        - "改善提案・異論 / Proposal or disagreement"
+        - "参考資料の追加 / Resource"
+        - "翻訳・多言語化 / Translation"
+        - "その他 / Other"
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: "対象箇所 / Section or page"
+      description: "該当するページ・見出し。全体への意見は「全体」 / Use 'general' for site-wide feedback."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "意見・提案 / Feedback or proposal"
+      description: "論点と理由、具体的な変更案があれば記載 / Explain the point, reasons, and suggested change if any."
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "参考文献・根拠・具体例 / Sources, reasons, examples"
+      description: "文献・リンク・経験談など。なし・未確認の場合も明記できます / Add links or examples when available; none or unverified is fine if indicated."
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "投稿前の確認 / Before submitting"
+      description: "以下を確認してから投稿してください。 / Please confirm each item before submitting."
+      options:
+        - label: "既存のIssueを検索しました。 / I searched existing issues."
+          required: true
+        - label: "行動規範と投稿ルールを読み、個人ではなく内容への議論を心がけます。 / I read the guidelines and will focus on the content, not the person."
+          required: true
+        - label: "引用・AI出力等は確認済みか未確認かを区別し、事実と意見を区別しています。 / I distinguish verified and unverified sources or AI output, if used, and distinguish facts from opinions."
+          required: true
+        - label: "公開する権利のない資料や、他人の個人情報・機密情報を含めていません。 / I have not included material I lack permission to share, private data, or confidential information."
+          required: true
