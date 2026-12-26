@@ -8,7 +8,7 @@ title: Math Research Commons
 **数学研究のための、誰もが参加できるオープンガイド。**  
 **An open, community-driven guide to mathematical research.**
 
-研究の進め方や論文の書き方を学ぶ機会は、誰にでも等しくあるわけではありません。AIを含む新しい道具によって数学を探究する機会が広がる今、研究の方法、成果の検証、公開の仕方に関する知識を、みんなで持ち寄りたいと考えています。
+研究の進め方や論文の書き方を学ぶ機会は、誰にでも等しく与えられるわけではありません。AIを含む新しい道具によって数学を探究する機会が広がる今、研究の方法、成果の検証、公開の仕方に関する知識を、みんなで持ち寄りたいと考えています。
 
 Access to research training is not equally distributed. As new tools, including AI, widen opportunities for mathematical discovery, we hope to share practical knowledge about research, verification, writing, and publication.
 
