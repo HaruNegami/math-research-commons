@@ -28,7 +28,13 @@ lang: ja
 
 対応するガイド：第1章（問題の明確化）、第2章（先行研究）、第7章（相談）。
 
+### 研究を初めて行う方・独立して研究する方へ
+
 - **H. Cohn**, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/). 独立して研究を進める方に向けた、文献調査・論文執筆・出版についての助言。初版掲載資料。原典ページの本文は直接取得できなかったため、詳細は未確認です。[MAA Mathematical Communication の紹介](https://mathcomm.org/writing/teaching-writing/)も参照。
+- **Matthew Romney**, [An Introduction to Mathematical Research for Undergraduates](https://math.stonybrook.edu/~mromney/REU_intro.pdf). 学部生向けの研究入門。問題の選び方や問いの立て方、数学的な結果の伝え方を扱っています。独立研究を始める方にも参考になります。
+
+### 研究・問題解決についてさらに学ぶ
+
 - **G. Pólya**, [How to Solve It: A New Aspect of Mathematical Method](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it), Princeton University Press, 1945（リンク先は2014年版）。邦題『いかにして問題をとくか』。問題解決や発見の方法を考えるための古典。出版社が販売する書籍であり、自由な転載・翻訳を許諾するオープンライセンスは確認できていません。
 - **T. Tao**, [Career advice](https://terrytao.wordpress.com/career-advice/). 研究者としての学習、研究活動、成果発表などに関する助言集。
 - **W. P. Thurston**, [On proof and progress in mathematics](https://doi.org/10.1090/S0273-0979-1994-00502-6), *Bull. Amer. Math. Soc. (N.S.)* **30** (1994), 161–177; [arXiv:math/9404236](https://arxiv.org/abs/math/9404236). 数学の発展を、証明の完成だけでなく、数学的理解とその共有という観点から考える論考。
@@ -40,6 +46,20 @@ lang: ja
 ## 2. 数学論文の書き方
 
 対応するガイド：第4章（論文・研究ノート）、第8章（公開前のセルフチェック）。
+
+初めて数学的な文章や論文を書く方には、次の公開資料から読み始めることをおすすめします。アマチュア専用ではない資料もありますが、研究経験の少ない方にも役立つものを選んでいます。
+
+### 数学的な文章・証明の書き方
+
+- **Francis Su**, [Writing Math Well](https://math.hmc.edu/su/writing-math-well/). 学部生向けの短い執筆ガイド。数学的な推論を文章として明確に伝えるための入門資料です。
+- **Keith Conrad**, [Advice on Mathematical Writing](https://kconrad.math.uconn.edu/blurbs/proofs/writingtips.pdf). 記号や数式の使い方、論証の記述などを、改善前後の具体例で解説しています。
+
+### 初めて研究論文を書く方へ
+
+- **Ashley Reiter**, [Writing a Research Paper in Mathematics](https://web.mit.edu/jrickert/www/mathadvice.html). 初めて数学の研究論文を書く人に向けた、論文の構成と執筆方法の案内です。
+- **Bruce C. Berndt**, [How to Write Mathematical Papers](https://berndt.web.illinois.edu/writingmath.pdf). タイトル、イントロダクション、論文の構成や執筆上の慣習に関する助言です。
+
+### より良い論文を書くために
 
 - **P. R. Halmos**, [How to write mathematics](https://doi.org/10.5169/seals-43857), *L’Enseignement Mathématique* **16** (1970), 123–152. 数学的アイデアを読者に伝えることを中心に据えた文章作法。
 - **一松 信 (S. Hitotumatu)**, [数学論文の書き方](https://doi.org/10.11429/sugaku1947.39.276), 『数学』 **39** (1987), 276–281. 日本語で読める日本数学会誌の執筆指南。

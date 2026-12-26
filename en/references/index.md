@@ -28,7 +28,13 @@ This collection offers further reading on mathematical research, writing, resear
 
 Related guide sections: 1 (clarifying the problem), 2 (literature), and 7 (asking for advice).
 
+### For first-time and independent researchers
+
 - **H. Cohn**, [Advice for amateur mathematicians on writing and publishing papers](https://cohn.mit.edu/advice/). Advice on literature searches, writing, and publication for people conducting research independently. Listed in the initial draft. The original page could not be retrieved directly, so its details remain unverified. See also the [MAA Mathematical Communication resource list](https://mathcomm.org/writing/teaching-writing/).
+- **Matthew Romney**, [An Introduction to Mathematical Research for Undergraduates](https://math.stonybrook.edu/~mromney/REU_intro.pdf). An undergraduate research primer covering problem selection, asking questions, and communicating mathematical results. Also useful for people beginning independent research.
+
+### Further reading on research and problem solving
+
 - **G. Pólya**, [How to Solve It: A New Aspect of Mathematical Method](https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it), Princeton University Press, 1945 (link to the 2014 edition). A classic on approaches to mathematical problem solving and discovery; published in Japanese as 『いかにして問題をとくか』. It is sold by its publisher; we have not identified an open license permitting redistribution or translation.
 - **T. Tao**, [Career advice](https://terrytao.wordpress.com/career-advice/). A collection of advice on learning, research activity, and communicating one's work.
 - **W. P. Thurston**, [On proof and progress in mathematics](https://doi.org/10.1090/S0273-0979-1994-00502-6), *Bull. Amer. Math. Soc. (N.S.)* **30** (1994), 161–177; [arXiv:math/9404236](https://arxiv.org/abs/math/9404236). An essay on mathematical progress in terms of understanding and sharing ideas, as well as proving theorems.
@@ -40,6 +46,20 @@ Related guide sections: 1 (clarifying the problem), 2 (literature), and 7 (askin
 ## 2. Writing mathematics
 
 Related guide sections: 4 (papers and research notes) and 8 (self-check before sharing).
+
+If you are writing mathematics or a research paper for the first time, we recommend starting with the following publicly available resources. Not all are specifically written for amateurs, but they are useful for readers with limited research experience.
+
+### Writing mathematics and proofs
+
+- **Francis Su**, [Writing Math Well](https://math.hmc.edu/su/writing-math-well/). Short undergraduate writing guides introducing ways to communicate mathematical reasoning clearly in prose.
+- **Keith Conrad**, [Advice on Mathematical Writing](https://kconrad.math.uconn.edu/blurbs/proofs/writingtips.pdf). Practical examples of how to improve notation, the use of equations, and the presentation of mathematical arguments.
+
+### For first-time research paper authors
+
+- **Ashley Reiter**, [Writing a Research Paper in Mathematics](https://web.mit.edu/jrickert/www/mathadvice.html). Guidance on the organization and writing of a mathematical research paper for first-time authors.
+- **Bruce C. Berndt**, [How to Write Mathematical Papers](https://berndt.web.illinois.edu/writingmath.pdf). Advice on titles, introductions, paper structure, and writing conventions.
+
+### Writing better research papers
 
 - **P. R. Halmos**, [How to write mathematics](https://doi.org/10.5169/seals-43857), *L’Enseignement Mathématique* **16** (1970), 123–152. Advice on writing with the communication of mathematical ideas to readers at its center.
 - **S. Hitotumatu (一松 信)**, [数学論文の書き方 (How to write mathematical papers)](https://doi.org/10.11429/sugaku1947.39.276), *Sūgaku* **39** (1987), 276–281. A Japanese-language article on mathematical writing in the journal of the Mathematical Society of Japan.
